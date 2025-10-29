@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscador en Hd</title>
+      <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f3f4f6;
+      color: #333;
+      padding: 30px;
+    }
+
+    .contenedor {
+      max-width: 600px;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    textarea, input {
+      width: 100%;
+      margin-bottom: 15px;
+      padding: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+    }
+
+    button {
+      background-color: #2563eb;
+      color: white;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background-color: #1e40af;
+    }
+
+    .resultado {
+      margin-top: 20px;
+      background: #f9fafb;
+      padding: 15px;
+      border-radius: 8px;
+    }
+
+    .resaltado {
+      background-color: yellow;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body style="background: url('./public/img/Fondos/fondo2.jpeg') no-repeat center center fixed; 
+             background-size: cover;">
+  <div class="contenedor">
+    <h2> Buscador de coincidencias</h2>
+
+    <label>Texto:</label>
+    <textarea id="texto" rows="6" placeholder="Escribe o pega tu texto aquí..."></textarea>
+
+    <label>Palabra o carácter a buscar:</label>
+    <input type="text" id="busqueda" placeholder="Ejemplo: casa, a, sol, etc.">
+    <p></p>
+    <button id="btnBuscar">Buscar</button>
+
+    <div class="resultado" id="resultado"></div>
+
+    <input type="text" id="reemplazo" class="form-control mt-2" placeholder="Palabra nueva...">
+    <button id="btnReemplazar" class="btn btn-warning mt-2">Reemplazar</button>
+  </div>
+    <script src="./bundle.js"></script>  
+</body>
+</html>
